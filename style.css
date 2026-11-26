@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  padding: 16px;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  padding: 24px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ffbe0b;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+.result {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  border-radius: 16px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.current-temp {
+  font-size: 38px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.hourly-title {
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  text-align: left;
+  opacity: 0.9;
+  font-weight: bold;
+}
+
+.hourly-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.hour-item {
+  min-width: 74px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 10px 6px;
+  font-size: 13px;
+  flex-shrink: 0;
+}* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  padding: 16px;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  padding: 24px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ffbe0b;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+.result {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  border-radius: 16px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.current-temp {
+  font-size: 38px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.hourly-title {
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  text-align: left;
+  opacity: 0.9;
+  font-weight: bold;
+}
+
+.hourly-list {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.hour-item {
+  min-width: 74px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 10px 6px;
+  font-size: 13px;
+  flex-shrink: 0;
+}
